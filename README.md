@@ -40,3 +40,4 @@ If you've already completed Steps 1 and 2, you can skip to Step 3. Please help y
 
 4. Complete the tasks in `src/main.cpp`
 
+   1. Once you complete task 1, comment the code out, and complete task 2.
